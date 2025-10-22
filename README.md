@@ -3,7 +3,8 @@
 This powerful web application leverages the Google Gemini API to automatically analyze news video content. Users can upload a video file, and the tool will generate a detailed, interactive breakdown, including a visual timeline of news vs. ad segments, searchable reports for each news story, and a list of web sources used for grounding the analysis.
 
 
-*(Note: Replace the above with a real screenshot of your application)*
+![WhatsApp Image 2025-10-22 at 4 05 33 PM (2)](https://github.com/user-attachments/assets/33d66ad6-6691-4519-968e-0395f70ce3ea)
+![WhatsApp Image 2025-10-22 at 4 05 33 PM (1)](https://github.com/user-attachments/assets/53b25f3f-6d37-4c78-9ca9-cc5065e6b4f3)
 
 ## ✨ Key Features
 
@@ -74,7 +75,5 @@ This project is set up as a simple static web application and does not require a
 
 4.  **Access the application:**
     Open your web browser and navigate to the local URL provided by your server. You can now upload a video and begin the analysis.
-![WhatsApp Image 2025-10-22 at 4 05 33 PM (2)](https://github.com/user-attachments/assets/33d66ad6-6691-4519-968e-0395f70ce3ea)
-![WhatsApp Image 2025-10-22 at 4 05 33 PM (1)](https://github.com/user-attachments/assets/53b25f3f-6d37-4c78-9ca9-cc5065e6b4f3)
 
     
